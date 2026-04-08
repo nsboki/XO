@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Ultimate | The Classic Game Evolved</title>
+    <meta name="description" content="Experience the ultimate Tic-Tac-Toe challenge with stunning visuals, smooth animations, and competitive gameplay.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Tic-Tac-<span>Toe</span></div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-to-play">How to Play</a></li>
+                <li><button class="cta-small">Play Now</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="reveal">The Classic Game <br><span>Evolved.</span></h1>
+                <p class="fade-in">Challenge your friends in the ultimate battle of wits. Sleek, fast, and visually stunning.</p>
+                <div class="hero-btns fade-in">
+                    <button class="cta-primary">Launch Game</button>
+                    <button class="cta-secondary">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper">
+                    <img src="hero.png" alt="Tic-Tac-Toe Ultimate Preview">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2 class="section-title">Why Choose <span>Ultimate?</span></h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon blue">X</div>
+                    <h3>Premium Visuals</h3>
+                    <p>Experience Tic-Tac-Toe like never before with high-fidelity graphics and neon aesthetics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon orange">O</div>
+                    <h3>Smooth Animations</h3>
+                    <p>Every move is complemented by fluid transitions and satisfying visual feedback.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon accent">✓</div>
+                    <h3>Instant Play</h3>
+                    <p>No downloads required. Jump straight into the action from your browser or desktop.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-to-play" class="how-to-play">
+            <div class="how-content">
+                <h2 class="section-title">How to <span>Play</span></h2>
+                <ol class="steps">
+                    <li>
+                        <span class="step-num">01</span>
+                        <div>
+                            <h4>Pick Your Symbol</h4>
+                            <p>Choose between the iconic Blue X or the fiery Orange O.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="step-num">02</span>
+                        <div>
+                            <h4>Place Your Moves</h4>
+                            <p>Take turns placing your marks on the 3x3 grid.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="step-num">03</span>
+                        <div>
+                            <h4>Claim Victory</h4>
+                            <p>Be the first to get three in a row horizontally, vertically, or diagonally!</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+            <div class="board-preview">
+                <div class="grid">
+                    <div class="cell" id="c0">X</div>
+                    <div class="cell" id="c1"></div>
+                    <div class="cell" id="c2">O</div>
+                    <div class="cell" id="c3"></div>
+                    <div class="cell" id="c4">X</div>
+                    <div class="cell" id="c5"></div>
+                    <div class="cell" id="c6">O</div>
+                    <div class="cell" id="c7"></div>
+                    <div class="cell" id="c8">X</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-card">
+                <h2>Ready to Start?</h2>
+                <p>Don't wait. The grid is calling your name.</p>
+                <button class="cta-large">Get Started Free</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tic-Tac-Toe Ultimate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
